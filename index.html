@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Tweaks — Free Windows App for Competitive Games</title>
+  <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-[#090d16] text-slate-100 font-sans antialiased">
+
+  <nav class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+    <a href="#" class="text-lg font-bold text-white flex items-center gap-2">
+      <span class="w-3 h-3 rounded-sm bg-sky-300 inline-block"></span> Apex Tweaks
+    </a>
+    <div class="flex items-center gap-3">
+      <button id="authBtn" type="button" onclick="openModal()" class="text-sm font-medium text-slate-300 hover:text-white px-4 py-2 cursor-pointer">Log in</button>
+      <a href="#ps5" class="text-sm font-medium text-slate-300 hover:text-white px-3 py-2">PS5 Guide</a>
+      <a id="navDl" href="#" class="bg-sky-300 hover:bg-sky-200 text-slate-950 font-semibold text-sm px-4 py-2 rounded-lg">Download free</a>
+    </div>
+  </nav>
+
+  <header class="max-w-4xl mx-auto px-6 pt-12 pb-16 text-center">
+    <p class="text-slate-400 text-sm font-medium mb-4">Free Windows app for competitive games</p>
+    <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight mb-6">
+      Less input delay. Fewer micro stutters.<br>
+      <span class="italic font-serif font-normal text-sky-200">That's what players report.</span>
+    </h1>
+    <p class="text-slate-300 text-lg max-w-xl mx-auto mb-8">
+      Apex Tweaks tunes Windows 10 &amp; 11 for competitive Fortnite, never the game itself. 100% free, undo any time.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4 mb-5">
+      <a id="heroDl" href="#" class="bg-sky-300 hover:bg-sky-200 text-slate-950 font-semibold px-7 py-3.5 rounded-full text-sm shadow-lg">Download free for Windows (.exe)</a>
+      <a href="#features" class="border border-slate-700 hover:border-slate-500 text-white font-medium px-7 py-3.5 rounded-full text-sm">See all tweaks &gt;</a>
+    </div>
+    <p class="text-xs text-slate-400">v2.1.0 · 12.6 MB · Windows 10 &amp; 11 (64-bit) · Includes 1-Click Revert Defaults</p>
+  </header>
+
+  <section id="features" class="max-w-4xl mx-auto px-6 pb-16 space-y-3">
+    <div class="bg-[#0e131f] border border-slate-800 p-5 rounded-xl flex justify-between items-center">
+      <div>
+        <div class="font-semibold text-white">1:1 Raw Mouse Input &amp; USB Wake</div>
+        <div class="text-xs text-slate-400">Removes pointer acceleration and prevents mouse USB power saving.</div>
+      </div>
+      <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded">FREE</span>
+    </div>
+    <div class="bg-[#0e131f] border border-slate-800 p-5 rounded-xl flex justify-between items-center">
+      <div>
+        <div class="font-semibold text-white">Disable GameDVR &amp; Game Bar</div>
+        <div class="text-xs text-slate-400">Stops hidden background recording and fullscreen UI hooks.</div>
+      </div>
+      <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded">FREE</span>
+    </div>
+    <div class="bg-[#0e131f] border border-slate-800 p-5 rounded-xl flex justify-between items-center">
+      <div>
+        <div class="font-semibold text-white">MMCSS Game Priority, HAGS &amp; Disable MPO</div>
+        <div class="text-xs text-slate-400">Prioritizes GPU/CPU game threads and removes DWM overlay stutters.</div>
+      </div>
+      <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded">FREE</span>
+    </div>
+    <div class="bg-[#0e131f] border border-slate-800 p-5 rounded-xl flex justify-between items-center">
+      <div>
+        <div class="font-semibold text-white">Fortnite High CPU Priority &amp; Network RSS</div>
+        <div class="text-xs text-slate-400">Locks FortniteClient-Win64-Shipping.exe to High priority and flushes DNS/TCP.</div>
+      </div>
+      <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded">FREE</span>
+    </div>
+  </section>
+
+  <section id="ps5" class="max-w-4xl mx-auto px-6 pb-20">
+    <div class="bg-[#0e131f] border border-slate-800 rounded-2xl p-6">
+      <h2 class="text-xl font-bold text-white mb-2">PlayStation 5 Low-Delay Settings</h2>
+      <p class="text-xs text-slate-400 mb-4">.exe apps only run on Windows PCs. On PS5, use these built-in settings:</p>
+      <ul class="text-xs text-slate-300 space-y-2">
+        <li>• <strong>Wired USB Controller:</strong> Settings &gt; Accessories &gt; Controller &gt; Communication Method &gt; Use USB Cable.</li>
+        <li>• <strong>120 FPS Performance Mode:</strong> Settings &gt; Saved Data &gt; Game Presets &gt; Performance Mode, then turn 120 FPS On in Fortnite.</li>
+        <li>• <strong>HDMI &amp; Ethernet:</strong> Turn Enable HDCP Off, turn ALLM On, and use a wired LAN cable with Cloudflare DNS.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div id="loginModal" class="fixed inset-0 bg-black/75 hidden items-center justify-center z-50 p-4">
+    <div class="bg-[#0e131f] border border-slate-800 rounded-2xl max-w-sm w-full p-6 relative">
+      <button type="button" onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white cursor-pointer">✕</button>
+      <h3 class="text-lg font-bold text-white mb-1">Log in to Apex Tweaks</h3>
+      <p class="text-xs text-slate-400 mb-4">Sign in with your email to save your profile.</p>
+      <form onsubmit="loginUser(event)" class="space-y-3">
+        <input type="email" id="userEmail" required placeholder="player@example.com" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white">
+        <input type="password" required placeholder="Password" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white">
+        <button type="submit" class="w-full bg-sky-300 hover:bg-sky-200 text-slate-950 font-semibold py-2.5 rounded-lg text-sm cursor-pointer">Sign In Free</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="border-t border-slate-900 py-8 text-center text-xs text-slate-500">
+    © 2026 Apex Tweaks · Always create a Windows Restore Point before applying tweaks.
+  </footer>
+
+  <script>
+    const url = "https://github.com";
+    document.getElementById("navDl").href = url;
+    document.getElementById("heroDl").href = url;
+
+    let user = localStorage.getItem("apex_user");
+    if (user) document.getElementById("authBtn").innerText = "👤 " + user;
+
+    function openModal() {
+      document.getElementById("loginModal").classList.remove("hidden");
+      document.getElementById("loginModal").classList.add("flex");
+    }
+    function closeModal() {
+      document.getElementById("loginModal").classList.add("hidden");
+      document.getElementById("loginModal").classList.remove("flex");
+    }
+    function loginUser(e) {
+      e.preventDefault();
+      user = document.getElementById("userEmail").value.split("@")[0];
+      localStorage.setItem("apex_user", user);
+      document.getElementById("authBtn").innerText = "👤 " + user;
+      closeModal();
+    }
+  </script>
+</body>
+</html>

@@ -97,9 +97,10 @@
 
   <script>
     const url = "https://github.com" + "/noambenatar18-collab/Apex-Tweaks/releases/download/v2.1.0/ApexTweaksApp.exe";
-    document.getElementById("navDl").href = url;
-    document.getElementById("heroDl").href = url;
-
+document.getElementById("navDl").href = url;
+document.getElementById("heroDl").href = url;
+document.getElementById("navDl").target = "_blank";
+document.getElementById("heroDl").target = "_blank";
     let user = localStorage.getItem("apex_user");
     if (user) document.getElementById("authBtn").innerText = "👤 " + user;
 
